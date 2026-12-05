@@ -27,11 +27,13 @@ In review:
 
 - [OHF-Voice/intents#4362](https://github.com/OHF-Voice/intents/pull/4362): fix the Vietnamese skip words so "giúp tôi" / "cho tôi" are understood
 - [home-assistant/core#194441](https://github.com/home-assistant/core/pull/194441): xiaomi_miio: treat network errors as "unavailable" instead of logging a traceback every poll
-- [Kaggle/kaggle-cli#1258](https://github.com/Kaggle/kaggle-cli/pull/1258): fix the broken `competitions pages` command
-- [n8n-io/n8n-docs#5815](https://github.com/n8n-io/n8n-docs/pull/5815): correct the Telegram Send Message Parse Mode default in the docs
+- [home-assistant/core#196773](https://github.com/home-assistant/core/pull/196773): xiaomi_miio: lazy discover for the Air Purifier 4 Lite (5× fewer drop-outs in a 3-day test)
+- [Kaggle/kaggle-cli#1263](https://github.com/Kaggle/kaggle-cli/pull/1263): fix the `competitions pages create` example in the docs (`--page-name`)
 
 Merged:
 
+- [Kaggle/kaggle-cli#1258](https://github.com/Kaggle/kaggle-cli/pull/1258): fix the broken `competitions pages` command
+- [n8n-io/n8n-docs#5815](https://github.com/n8n-io/n8n-docs/pull/5815): correct the Telegram Send Message Parse Mode default in the docs
 - [OHF-Voice/intents#4359](https://github.com/OHF-Voice/intents/pull/4359): Vietnamese sentences for setting fan speed (Home Assistant voice)
 - [home-assistant/core#194082](https://github.com/home-assistant/core/pull/194082): mark the xiaomi_miio vacuum action fields as required
 - [tranhuuhuy297/cliccy#5](https://github.com/tranhuuhuy297/cliccy/pull/5): faster hotkey handling through socket IPC (Rust)
