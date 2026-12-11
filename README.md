@@ -16,6 +16,7 @@ and contribute fixes and Vietnamese language support to the open-source tools I 
 
 | Project | What it does |
 | --- | --- |
+| [Deepsfinance](https://deepsfinance.com/) | Free research on Vietnamese listed companies: financial statements, major shareholders, and company leadership · [FPT example](https://deepsfinance.com/company/FPT) |
 | [finance-news-scraper](https://github.com/Nghiauet/finance-news-scraper) | Vietnamese finance news → structured data (FastAPI, Redis, LLM extraction) |
 | [finance-ssc-scraper](https://github.com/Nghiauet/finance-ssc-scraper) | Financial reports from Vietnam's SSC → PostgreSQL |
 | [GPU-monitor](https://github.com/Nghiauet/GPU-monitor) | `nvidia-smi` across many servers over SSH → SQLite → React dashboard |
